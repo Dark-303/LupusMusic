@@ -1,0 +1,12 @@
+{
+  "Id": "s0003",
+  "Title": "ミッドナイト・リフレクション",
+  "Artist": "NOMELON NOLEMON",
+  "Album": "機動戦士ガンダムGQuuuuuux",
+  "Cover": "cover.jpg",
+  "LyricFiles": {
+    "English": "lyricsEnglish.txt",
+    "Kaji": "lyricsKanji.txt",
+    "Romaji": "lyricsRomaji.txt"
+  }
+}

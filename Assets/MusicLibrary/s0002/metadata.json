@@ -1,0 +1,12 @@
+{
+  "Id" : "s0002",
+  "Title": "DAYBREAK'S BELL",
+  "Artist": "L'Arc~en~Ciel",
+  "Album": "機動戦士ガンダム00",
+  "Cover": "cover.jpg",
+  "LyricFiles": {
+    "English": "lyricsEnglish.txt",
+    "Kanji": "lyricsKanji.txt",
+    "Romaji": "lyricsRomaji.txt"
+  }
+}

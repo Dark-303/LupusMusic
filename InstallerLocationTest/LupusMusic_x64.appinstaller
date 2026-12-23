@@ -1,0 +1,23 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<AppInstaller
+	Uri="file:///C:/Users/ICung/source/repos/LupusMusic/InstallerLocationTest/LupusMusic_x64.appinstaller"
+	Version="1.2.0.0" xmlns="http://schemas.microsoft.com/appx/appinstaller/2017/2">
+	<MainPackage
+		Name="114ee5c4-173d-44a9-8c43-bd3342a6e0b1"
+		Version="1.2.0.0"
+		Publisher="CN=Lupus08"
+		Uri="file:///C:/Users/ICung/source/repos/LupusMusic/InstallerLocationTest/LupusMusic_1.2.0.0_x64_Test/LupusMusic_1.2.0.0_x64.msix"
+		ProcessorArchitecture="x64" />
+	<Dependencies>
+		<Package
+			Name="Microsoft.WindowsAppRuntime.2"
+			Publisher="CN=Microsoft Corporation, O=Microsoft Corporation, L=Redmond, S=Washington, C=US"
+			ProcessorArchitecture="x64"
+			Uri="file:///C:/Users/ICung/source/repos/LupusMusic/InstallerLocationTest/LupusMusic_1.2.0.0_x64_Test/Dependencies/x64/Microsoft.WindowsAppRuntime.2.msix"
+			Version="2.2.0.0" />
+	</Dependencies>
+	<UpdateSettings>
+		<OnLaunch
+			HoursBetweenUpdateChecks="0" />
+	</UpdateSettings>
+</AppInstaller>

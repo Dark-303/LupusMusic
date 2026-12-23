@@ -1,0 +1,12 @@
+{
+  "Id": "s0004",
+  "Title": "儚くも永久のカナシ ",
+  "Artist": "UVERworld",
+  "Album": "機動戦士ガンダム00",
+  "Cover": "cover.jpg",
+  "LyricFiles": {
+    "English": "lyricsEnglish.txt",
+    "Kanji": "lyricsKanji.txt",
+    "Romaji": "lyricsRomaji.txt"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "LupusMusic (Package)": {
+      "commandName": "MsixPackage"
+    },
+    "LupusMusic (Unpackaged)": {
+      "commandName": "Project"
+    }
+  }
+}

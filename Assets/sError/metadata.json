@@ -1,0 +1,10 @@
+{
+  "Id": "sError",
+  "Title": "Error",
+  "Artist": "There was an error loading metadata.json",
+  "Album": "Error",
+  "Cover": "cover.png",
+  "LyricFiles": {
+    "Error" : "lyricsError.txt"
+  }
+}

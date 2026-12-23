@@ -1,0 +1,12 @@
+{
+  "Id" :  "s0001",
+  "Title": "閃光",
+  "Artist": "[Alexandros]",
+  "Album": "機動戦士ガンダム 閃光のハサウェイ",
+  "Cover": "cover.png",
+  "LyricFiles": {
+    "English": "lyricsEnglish.txt",
+    "Kanji": "lyricsKanji.txt",
+    "Romaji": "lyricsRomaji.txt"
+  }
+}
